@@ -490,12 +490,11 @@
     color: var(--accent);
     font-variant-numeric: tabular-nums;
   }
-  .role-step + .role-step { margin-top: 30px; padding-top: 26px; border-top: 1px dashed var(--line); }
 
   /* ---------- skills ---------- */
   .skills {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 32px;
   }
   .skill-group h3 { margin: 0 0 14px; }
@@ -599,7 +598,7 @@
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-      <a href="CV%20-%20MUHAMMAD%20ASNUR%20RAMDANI%20-%20REV%20-%20OPT.pdf" download="CV-Muhammad-Asnur-Ramdani.pdf">CV ↓</a>
+      <a href="CV%20-%20MUHAMMAD%20ASNUR%20RAMDANI%20-%20REV%20-%20IMPRV.pdf" download="CV-Muhammad-Asnur-Ramdani.pdf">CV ↓</a>
     </nav>
   </header>
 
@@ -612,9 +611,9 @@
       <div class="hero-grid">
         <div>
           <p class="role">I build <em>Go</em> services and distributed systems that stay fast under real traffic.</p>
-          <p class="summary">Backend engineer with 5+ years of software engineering experience. I design scalable microservices, real-time systems, and data-intensive services serving 20M+ monthly users, with a focus on performance, concurrency, caching, messaging, Kubernetes, and cloud-native architecture.</p>
+          <p class="summary">Backend engineer with 5+ years of experience building high-traffic, cloud-native systems in Go. I currently own content discovery and the player platform for Vision+, an OTT streaming service with 20M+ monthly active users, and led the architecture of a 16-microservice on-demand platform as a freelance engineer. Strong in performance optimization, caching, messaging, and Kubernetes.</p>
           <div class="cta">
-            <a class="btn primary" href="CV%20-%20MUHAMMAD%20ASNUR%20RAMDANI%20-%20REV%20-%20OPT.pdf" download="CV-Muhammad-Asnur-Ramdani.pdf">Download CV ↓</a>
+            <a class="btn primary" href="CV%20-%20MUHAMMAD%20ASNUR%20RAMDANI%20-%20REV%20-%20IMPRV.pdf" download="CV-Muhammad-Asnur-Ramdani.pdf">Download CV ↓</a>
             <a class="btn" href="mailto:asnurramdhani12@gmail.com">Email me</a>
             <a class="btn" href="https://www.linkedin.com/in/asnurramdani/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
@@ -629,7 +628,7 @@
             <li><span class="k">Peak throughput</span><span class="v">3K+<small>req/s</small></span></li>
             <li><span class="k">Recommendation API latency</span><span class="v good">−72%</span></li>
             <li><span class="k">Abusive and bot traffic</span><span class="v good">−98%</span></li>
-            <li><span class="k">Smart TV pairing, avg time</span><span class="v">0.3<small>s</small></span></li>
+            <li><span class="k">Smart TV pairing success</span><span class="v good">99%</span></li>
             <li><span class="k">Engagement events in ClickHouse</span><span class="v">80M+</span></li>
           </ul>
         </aside>
@@ -646,8 +645,8 @@
       </div>
       <div class="systems">
         <article class="sys">
-          <div class="sys-top"><h3>Smart TV pairing</h3><span class="metric">0.3 s · 99%</span></div>
-          <p>Real-time pairing between phones and Smart TVs for Vision+, used by 250K+ users. Average pairing time is 0.3 seconds with a 99% success rate.</p>
+          <div class="sys-top"><h3>Smart TV pairing</h3><span class="metric">99% success</span></div>
+          <p>Real-time pairing between phones and Smart TVs for Vision+, used by 250K+ users, with a 99% pairing success rate.</p>
           <div class="stack"><b>Go</b> · WebSockets · Redis · Kubernetes</div>
         </article>
         <article class="sys">
@@ -657,12 +656,12 @@
         </article>
         <article class="sys">
           <div class="sys-top"><h3>Content discovery pipeline</h3><span class="metric">−72% latency</span></div>
-          <p>Recombee-powered FYP and feeds for Vision+ Short (3M+ users), plus ClickHouse analytics over 80M+ engagement events. Reusing HTTP connections cut Recombee API latency by 72%.</p>
-          <div class="stack"><b>Go</b> · Recombee · ClickHouse · RabbitMQ</div>
+          <p>Recombee-powered FYP and feeds for Vision+ Short, plus ClickHouse analytics over 80M+ engagement events. Reusing HTTP connections cut Recombee API latency by 72%.</p>
+          <div class="stack"><b>Go</b> · Python · Recombee · ClickHouse</div>
         </article>
         <article class="sys">
           <div class="sys-top"><h3>On-demand platform</h3><span class="metric">16 services · 6 mo</span></div>
-          <p>Led the backend for a Gojek-like platform: driver matching, search, promotion, notification, and payment, with geospatial order matching and real-time communication.</p>
+          <p>Led the backend for a Gojek-like platform with a team of 6 engineers: driver matching, search, promotion, notification, and payment, with geospatial order matching and real-time communication.</p>
           <div class="stack"><b>Go</b> · Elasticsearch · Google Maps API · NATS · ArgoCD</div>
         </article>
       </div>
@@ -689,17 +688,9 @@
               <span class="tick" style="left:83.333%">2026</span>
             </div>
           </div>
-          <a class="trace-row" href="#exp-automata">
-            <div class="trace-name"><b>Automata Info Nusantara</b><span>Web Developer</span></div>
-            <div class="track"><div class="bar" style="--l:6.944%;--w:4.167%"><span class="dur out">3m</span></div></div>
-          </a>
-          <a class="trace-row" href="#exp-dpmptsp">
-            <div class="trace-name"><b>DPMPTSP DKI Jakarta</b><span>Full Stack Engineer</span></div>
-            <div class="track"><div class="bar" style="--l:13.889%;--w:16.667%"><span class="dur in">1y</span></div></div>
-          </a>
           <a class="trace-row" href="#exp-dpmptsp">
             <div class="trace-name"><b>DPMPTSP DKI Jakarta</b><span>Backend Engineer</span></div>
-            <div class="track"><div class="bar" style="--l:29.167%;--w:23.611%"><span class="dur in">1y 5m</span></div></div>
+            <div class="track"><div class="bar" style="--l:13.889%;--w:38.889%"><span class="dur in">2y 4m</span></div></div>
           </a>
           <a class="trace-row" href="#exp-nerdvana">
             <div class="trace-name"><b>Nerdvana Solusi Teknologi</b><span>Backend Engineer</span></div>
@@ -747,21 +738,21 @@
 
           <h4>Vision+ Short · Content discovery &amp; recommendation</h4>
           <ul>
-            <li>Owned backend development for Vision+ Short's content discovery and recommendation pipeline, serving <strong>3M+</strong> users.</li>
-            <li>Integrated Recombee for personalized FYP and content feeds, processing <strong>2K+</strong> user events per day.</li>
-            <li>Reduced Recombee API latency by <strong>72%</strong> by reusing HTTP connections and eliminating repeated TCP/TLS handshakes.</li>
-            <li>Built ClickHouse analytics pipelines processing <strong>80M+</strong> engagement events for content ranking, personalization, and editorial insights.</li>
-            <li>Designed content classification and clustering systems organizing <strong>25K+</strong> content items across <strong>300+</strong> genres.</li>
+            <li>Own the backend of the content discovery and recommendation pipeline, integrating Recombee to power personalized FYP and content feeds.</li>
+            <li>Cut Recombee API latency by <strong>72%</strong> by reusing HTTP connections and removing repeated TCP/TLS handshakes in a Python service.</li>
+            <li>Built ClickHouse analytics pipelines over <strong>80M+</strong> engagement events to support content ranking, personalization, and editorial insights.</li>
+            <li>Designed content classification and clustering that organizes <strong>25K+</strong> items across <strong>300+</strong> genres.</li>
+            <li>Built a multi-provider authentication service (Google, Apple, Huawei) with centralized user account management, and integrated it with B2B partner systems for automated user provisioning.</li>
           </ul>
 
           <h4>Vision+ Core Platform</h4>
           <ul>
-            <li>Led development of the Player Service supporting <strong>20M+</strong> monthly active users using Golang and Kubernetes.</li>
-            <li>Built a real-time Smart TV pairing system serving <strong>250K+</strong> users, with <strong>99%</strong> pairing success and <strong>0.3s</strong> average pairing time.</li>
-            <li>Developed content processing and delivery pipelines using AWS MediaConvert, MediaPackage, and S3.</li>
-            <li>Built custom KrakenD middleware for rate limiting, JWT authentication, CAPTCHA, and CSRF protection, reducing abusive and bot traffic by <strong>98%</strong>.</li>
-            <li>Optimized backend performance with Redis, RabbitMQ, and Go concurrency, sustaining <strong>3K+ req/s</strong> during peak traffic.</li>
-            <li>Operated <strong>4+</strong> microservices on Kubernetes with OpenTelemetry-based observability.</li>
+            <li>Led development of the Player Service in Go on Kubernetes, serving <strong>20M+</strong> MAU.</li>
+            <li>Built a real-time Smart TV pairing system for <strong>250K+</strong> users with <strong>99%</strong> pairing success.</li>
+            <li>Built custom KrakenD middleware (rate limiting, JWT auth, CAPTCHA, CSRF protection), reducing abusive and bot traffic by <strong>98%</strong>.</li>
+            <li>Sustained <strong>3K+ req/s</strong> at peak using Redis, RabbitMQ, and Go concurrency.</li>
+            <li>Built content processing and delivery pipelines on AWS MediaConvert, MediaPackage, and S3.</li>
+            <li>Operate <strong>4+</strong> microservices on Kubernetes with OpenTelemetry observability.</li>
           </ul>
         </div>
       </article>
@@ -776,11 +767,11 @@
           <h3>PT Super Multi Bisnis Internasional</h3>
           <p class="title">Lead Backend Developer</p>
           <ul>
-            <li>Led architecture and end-to-end backend delivery of <strong>16</strong> microservices for a Gojek-like on-demand platform within <strong>6 months</strong>.</li>
-            <li>Designed a standardized service architecture, boilerplates, and internal SDKs adopted across the platform.</li>
-            <li>Architected core services including driver matching, search, promotion, notification, and payment.</li>
-            <li>Built geospatial driver-order matching using Elasticsearch, Google Maps API, and RabbitMQ, plus real-time communication using WebSockets, TURN, and NATS.</li>
-            <li>Managed Kubernetes infrastructure and CI/CD using Docker, Helm, Jenkins, and ArgoCD.</li>
+            <li>Led backend architecture and delivery of <strong>16</strong> microservices for a Gojek-like on-demand platform in <strong>6 months</strong>, working with <strong>6</strong> engineers.</li>
+            <li>Defined standardized service boilerplates and internal SDKs adopted across all services.</li>
+            <li>Architected driver matching, search, promotion, notification, and payment services.</li>
+            <li>Built geospatial driver-order matching with Elasticsearch, Google Maps API, and RabbitMQ; built real-time communication with WebSockets, TURN, and NATS.</li>
+            <li>Set up Kubernetes infrastructure and CI/CD with Docker, Helm, Jenkins, and ArgoCD.</li>
           </ul>
         </div>
       </article>
@@ -795,10 +786,9 @@
           <h3>PT Nerdvana Solusi Teknologi</h3>
           <p class="title">Backend Engineer</p>
           <ul>
-            <li>Developed Golang APIs for internal banking applications with secure role-based access control (RBAC).</li>
-            <li>Built and deployed containerized microservices on an on-premises Kubernetes cluster.</li>
-            <li>Implemented gRPC for service-to-service communication across microservices.</li>
-            <li>Designed and optimized PostgreSQL transactional queries for consistency and performance under load.</li>
+            <li>Built Go APIs for internal banking applications with role-based access control (RBAC).</li>
+            <li>Deployed containerized microservices on an on-premises Kubernetes cluster, with gRPC for service-to-service communication.</li>
+            <li>Optimized PostgreSQL transactional queries for consistency and performance under load.</li>
           </ul>
         </div>
       </article>
@@ -811,40 +801,13 @@
         </div>
         <div>
           <h3>DPMPTSP DKI Jakarta</h3>
-          <div class="role-step">
-            <p class="title">Backend Engineer · Oct 2022 – Feb 2024</p>
-            <ul>
-              <li>Developed and maintained scalable RESTful APIs in Golang for GIS-based government applications.</li>
-              <li>Integrated GeoServer services and improved API performance with Redis in-memory caching.</li>
-              <li>Built and deployed containerized backend services using Docker and Kubernetes.</li>
-              <li>Designed and implemented a dynamic Form Builder API using Golang and MongoDB.</li>
-            </ul>
-          </div>
-          <div class="role-step">
-            <p class="title">Full Stack Engineer · Nov 2021 – Oct 2022</p>
-            <ul>
-              <li>Built GIS-enabled web applications integrating Golang APIs, GeoServer, and Mapbox.</li>
-              <li>Implemented real-time features using WebSockets for instant in-app communication.</li>
-              <li>Optimized map rendering by converting GeoJSON to vector tiles using Protobuf.</li>
-              <li>Designed and optimized spatial queries using PostGIS and PostgreSQL.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="job" id="exp-automata">
-        <div class="job-meta">
-          <span class="when">Jun 2021 – Aug 2021</span>
-          <span>Bekasi, West Java</span>
-          <span class="chip">Full-time</span>
-        </div>
-        <div>
-          <h3>PT Automata Info Nusantara</h3>
-          <p class="title">Web Developer</p>
+          <p class="title">Backend Engineer</p>
           <ul>
-            <li>Developed an internal business and asset management web application for operational tracking and reporting.</li>
-            <li>Built and deployed a full-stack application using PHP, JavaScript, HTML, and CSS.</li>
-            <li>Implemented CI/CD pipelines with GitHub Actions for automated build and deployment.</li>
+            <li>Developed RESTful APIs in Go for GIS-based government applications, deployed as containers on Kubernetes.</li>
+            <li>Improved API response time by <strong>86%</strong> with Redis caching in front of GeoServer services.</li>
+            <li>Designed a dynamic Form Builder API in Go and MongoDB.</li>
+            <li>Cut map load time by <strong>90%</strong> by converting GeoJSON to Protobuf vector tiles.</li>
+            <li>Optimized PostGIS/PostgreSQL spatial queries and built real-time in-app messaging with WebSockets.</li>
           </ul>
         </div>
       </article>
@@ -857,9 +820,15 @@
       </div>
       <div class="skills">
         <div class="skill-group">
-          <h3 class="label">Languages &amp; backend</h3>
+          <h3 class="label">Languages</h3>
           <div class="tags">
-            <span class="tag">Go</span><span class="tag">Python</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">gRPC</span><span class="tag">Microservices</span><span class="tag">WebSockets</span>
+            <span class="tag">Go</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">Rust</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="label">Backend</h3>
+          <div class="tags">
+            <span class="tag">Microservices</span><span class="tag">REST API</span><span class="tag">gRPC</span><span class="tag">WebSockets</span><span class="tag">System Design</span><span class="tag">Concurrency</span><span class="tag">Rate Limiting</span><span class="tag">JWT Authentication</span>
           </div>
         </div>
         <div class="skill-group">
@@ -869,9 +838,15 @@
           </div>
         </div>
         <div class="skill-group">
-          <h3 class="label">Infrastructure</h3>
+          <h3 class="label">Infrastructure &amp; DevOps</h3>
           <div class="tags">
-            <span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">KrakenD</span><span class="tag">Nginx</span><span class="tag">OpenTelemetry</span><span class="tag">Grafana</span><span class="tag">Helm</span><span class="tag">ArgoCD</span>
+            <span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Helm</span><span class="tag">ArgoCD</span><span class="tag">Jenkins</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">AWS (MediaConvert, MediaPackage, S3)</span><span class="tag">KrakenD</span><span class="tag">Nginx</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="label">Observability</h3>
+          <div class="tags">
+            <span class="tag">OpenTelemetry</span><span class="tag">Grafana</span>
           </div>
         </div>
         <div class="skill-group">
@@ -921,8 +896,8 @@
         </div>
         <div class="contact-item">
           <span class="label">Résumé</span>
-          <span class="val">PDF · 2 pages · 104 KB</span>
-          <a class="btn primary copy" href="CV%20-%20MUHAMMAD%20ASNUR%20RAMDANI%20-%20REV%20-%20OPT.pdf" download="CV-Muhammad-Asnur-Ramdani.pdf">Download CV ↓</a>
+          <span class="val">PDF · 2 pages · 102 KB</span>
+          <a class="btn primary copy" href="CV%20-%20MUHAMMAD%20ASNUR%20RAMDANI%20-%20REV%20-%20IMPRV.pdf" download="CV-Muhammad-Asnur-Ramdani.pdf">Download CV ↓</a>
         </div>
       </div>
     </section>
